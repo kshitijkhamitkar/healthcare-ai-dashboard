@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16
+    container_name: hospital_db
+    environment:
+      POSTGRES_USER: hospital
+      POSTGRES_PASSWORD: hospital
+      POSTGRES_DB: hospital_ops
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./data/seeds/001_schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+      - ./data/seeds/002_seed.sql:/docker-entrypoint-initdb.d/002_seed.sql:ro
+
+volumes:
+  pgdata:

@@ -1,0 +1,10 @@
+# KPI Dictionary (simple words)
+
+1. ER Arrivals — how many people came to ER
+2. ER Wait Time — average minutes before doctor
+3. Bed Occupancy % — how full the hospital is
+4. Average Stay (days) — how long patients stay
+5. Discharges — how many left today
+6. Waiting for Bed — ER patients waiting for a room
+7. 30-Day Return Rate — % who came back in 30 days
+8. Left Without Being Seen — % who quit waiting

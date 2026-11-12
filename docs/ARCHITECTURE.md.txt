@@ -1,0 +1,6 @@
+Modular monolith.
+Frontend: Next.js
+Backend: FastAPI
+DB: PostgreSQL
+AI: Gemini + SQL validation
+Rule: database computes numbers, AI only explains.
