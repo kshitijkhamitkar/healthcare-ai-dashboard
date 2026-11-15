@@ -9,6 +9,17 @@ Built as a portfolio / learning project with **synthetic demo data only** — no
 ![Stack](https://img.shields.io/badge/PostgreSQL-Docker-336791)
 ![Stack](https://img.shields.io/badge/Gemini-AI_Chat-4285F4)
 
+## Demo Video
+
+[Watch 90-sec walkthrough](https://youtu.be/uPV6rQdB5Hc)
+
+[![Healthcare AI Dashboard Demo](https://img.youtube.com/vi/uPV6rQdB5Hc/hqdefault.jpg)](https://youtu.be/uPV6rQdB5Hc)
+
+### For recruiters (30 seconds)
+1. Watch the [demo video](https://youtu.be/uPV6rQdB5Hc)
+2. Skim screenshots below
+3. (Optional) Clone and run locally if you want to try AI chat yourself
+
 ---
 
 ## Screenshots
