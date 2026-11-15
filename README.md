@@ -11,6 +11,19 @@ Built as a portfolio / learning project with **synthetic demo data only** — no
 
 ---
 
+## Screenshots
+
+### Live KPI dashboard
+![KPI dashboard with 8 hospital operations metrics](docs/images/01-dashboard-kpis.png)
+
+### Operations charts
+![Admissions vs discharges, ER pressure signals, bed status, occupancy by department](docs/images/02-operations-charts.png)
+
+### AI Ops Assistant (Gemini, grounded in Postgres)
+![AI chat answering ER wait-time question from live dashboard data](docs/images/03-ai-ops-chat.png)
+
+---
+
 ## What it does
 
 - **8 KPI cards** from a live database (ER arrivals, wait time, bed occupancy, stays, discharges, boarding, 30-day returns, left without being seen)
@@ -40,7 +53,8 @@ healthcare-ai-dashboard/
 ├── apps/web/              # Next.js dashboard UI
 ├── services/api/          # FastAPI + KPI/charts/chat
 ├── data/seeds/            # SQL schema + synthetic data
-├── docs/                  # Day-by-day notes + KPI dictionary
+├── docs/                  # Notes + screenshots
+│   └── images/            # README demo screenshots
 ├── scripts/               # start-all.ps1 / stop-all.ps1
 ├── docker-compose.yml     # Postgres
 └── .vscode/tasks.json     # Start/Stop tasks
