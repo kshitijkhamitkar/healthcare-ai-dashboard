@@ -14,9 +14,11 @@ DATABASE_URL = os.getenv(
 
 
 def _normalize_database_url(url: str) -> str:
-    """Ensure cloud Postgres URLs (Neon/Render) use SSL when needed."""
+    """Normalize cloud Postgres URLs for psycopg/libpq."""
     if not url:
         return url
+
+    url = url.strip().strip('"').strip("'")
 
     # Neon/Render often provide postgres:// — psycopg accepts postgresql://
     if url.startswith("postgres://"):
@@ -25,6 +27,10 @@ def _normalize_database_url(url: str) -> str:
     parsed = urlparse(url)
     host = (parsed.hostname or "").lower()
     query = dict(parse_qsl(parsed.query, keep_blank_values=True))
+
+    # Some Neon URLs include channel_binding=require; older bundled libpq
+    # builds reject it and fail the whole connection string parse.
+    query.pop("channel_binding", None)
 
     is_cloud = any(
         part in host
