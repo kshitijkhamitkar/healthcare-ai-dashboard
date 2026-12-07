@@ -11,18 +11,18 @@ Built as a portfolio / learning project with **synthetic demo data only** — no
 
 ## Live Demo
 
-> After deploy, put your URLs here (see [docs/DEPLOY.md](docs/DEPLOY.md)).
-
-- **App:** _coming soon — Vercel_
-- **API docs:** _coming soon — Render_
+- **App:** [healthcare-ai-dashboard-six.vercel.app](https://healthcare-ai-dashboard-six.vercel.app)
+- **API docs:** [healthcare-ai-dashboard-78qq.onrender.com/docs](https://healthcare-ai-dashboard-78qq.onrender.com/docs)
 - **Video:** [Watch 90-sec walkthrough](https://youtu.be/uPV6rQdB5Hc)
 
 [![Healthcare AI Dashboard Demo](https://img.youtube.com/vi/uPV6rQdB5Hc/hqdefault.jpg)](https://youtu.be/uPV6rQdB5Hc)
 
 ### For recruiters (30 seconds)
-1. Open the live app (or watch the [demo video](https://youtu.be/uPV6rQdB5Hc))
+1. Open the [live app](https://healthcare-ai-dashboard-six.vercel.app) (or watch the [demo video](https://youtu.be/uPV6rQdB5Hc))
 2. Skim screenshots below
-3. (Optional) Hit API `/docs` or clone and run locally
+3. (Optional) Hit [API `/docs`](https://healthcare-ai-dashboard-78qq.onrender.com/docs) or clone and run locally
+
+> Note: the free Render API may sleep when idle — first load can take ~30–60s.
 
 ---
 
