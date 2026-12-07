@@ -1,3 +1,5 @@
+import os
+
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
@@ -7,14 +9,29 @@ from .charts import fetch_charts
 from .db import get_connection
 from .kpis import fetch_kpis
 
-app = FastAPI(title="Healthcare AI Dashboard API", version="0.2.0")
+app = FastAPI(title="Healthcare AI Dashboard API", version="0.3.0")
+
+
+def _cors_origins() -> list[str]:
+    raw = os.getenv("CORS_ORIGINS", "").strip()
+    defaults = [
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+    ]
+    if not raw:
+        return defaults
+    extras = [origin.strip() for origin in raw.split(",") if origin.strip()]
+    # Preserve order, drop duplicates
+    merged: list[str] = []
+    for origin in defaults + extras:
+        if origin not in merged:
+            merged.append(origin)
+    return merged
+
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-    ],
+    allow_origins=_cors_origins(),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -23,6 +40,15 @@ app.add_middleware(
 
 class ChatRequest(BaseModel):
     question: str = Field(min_length=3, max_length=500)
+
+
+@app.get("/")
+def root():
+    return {
+        "name": "Healthcare AI Dashboard API",
+        "docs": "/docs",
+        "health": "/health",
+    }
 
 
 @app.get("/health")

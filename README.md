@@ -9,16 +9,20 @@ Built as a portfolio / learning project with **synthetic demo data only** — no
 ![Stack](https://img.shields.io/badge/PostgreSQL-Docker-336791)
 ![Stack](https://img.shields.io/badge/Gemini-AI_Chat-4285F4)
 
-## Demo Video
+## Live Demo
 
-[Watch 90-sec walkthrough](https://youtu.be/uPV6rQdB5Hc)
+> After deploy, put your URLs here (see [docs/DEPLOY.md](docs/DEPLOY.md)).
+
+- **App:** _coming soon — Vercel_
+- **API docs:** _coming soon — Render_
+- **Video:** [Watch 90-sec walkthrough](https://youtu.be/uPV6rQdB5Hc)
 
 [![Healthcare AI Dashboard Demo](https://img.youtube.com/vi/uPV6rQdB5Hc/hqdefault.jpg)](https://youtu.be/uPV6rQdB5Hc)
 
 ### For recruiters (30 seconds)
-1. Watch the [demo video](https://youtu.be/uPV6rQdB5Hc)
+1. Open the live app (or watch the [demo video](https://youtu.be/uPV6rQdB5Hc))
 2. Skim screenshots below
-3. (Optional) Clone and run locally if you want to try AI chat yourself
+3. (Optional) Hit API `/docs` or clone and run locally
 
 ---
 
@@ -64,12 +68,17 @@ healthcare-ai-dashboard/
 ├── apps/web/              # Next.js dashboard UI
 ├── services/api/          # FastAPI + KPI/charts/chat
 ├── data/seeds/            # SQL schema + synthetic data
-├── docs/                  # Notes + screenshots
+├── docs/                  # Notes + screenshots + DEPLOY.md
 │   └── images/            # README demo screenshots
 ├── scripts/               # start-all.ps1 / stop-all.ps1
 ├── docker-compose.yml     # Postgres
+├── render.yaml            # Render Blueprint (API)
 └── .vscode/tasks.json     # Start/Stop tasks
 ```
+
+## Deploy remotely
+
+Step-by-step (Neon + Render + Vercel): **[docs/DEPLOY.md](docs/DEPLOY.md)**
 
 ---
 
